@@ -1,4 +1,4 @@
 
 Acerca de : 
-Programa simple de ciiente de facebook, para la materia computación en java. 
+Programa simple de cliente de facebook, para la materia computación en java.Usando la libreria facebook4j. 
 
